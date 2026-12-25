@@ -126,11 +126,28 @@ public final class ShopGUI {
                 List.of(cfg.color("&f" + balance))));
     }
 
+    /** Красно-белая рамка с декором. Середина меню остаётся пустой. */
     private void fill(Inventory inv) {
-        ItemStack pane = button(Material.GRAY_STAINED_GLASS_PANE, Component.text(" "), List.of());
-        for (int i = 0; i < inv.getSize(); i++) {
-            inv.setItem(i, pane);
+        ItemStack red = button(Material.RED_STAINED_GLASS_PANE, Component.text(" "), List.of());
+        ItemStack white = button(Material.WHITE_STAINED_GLASS_PANE, Component.text(" "), List.of());
+        int size = inv.getSize();
+        for (int i = 0; i < size; i++) {
+            int row = i / 9;
+            int column = i % 9;
+            if (row == 0 || row == size / 9 - 1 || column == 0 || column == 8) {
+                inv.setItem(i, (row + column) % 2 == 0 ? red : white);
+            }
         }
+
+        ConfigManager cfg = plugin.configManager();
+        ItemStack lantern = button(Material.SEA_LANTERN, cfg.color("&b❄"), List.of());
+        for (int slot : new int[]{0, 8, size - 9, size - 1}) {
+            inv.setItem(slot, lantern);
+        }
+        ItemStack tree = button(Material.SPRUCE_SAPLING, cfg.color("&a&lС НОВЫМ ГОДОМ!"), List.of());
+        inv.setItem(2, tree);
+        inv.setItem(6, tree);
+        inv.setItem(4, button(Material.NETHER_STAR, cfg.color("&f❄ &c&lNYMBUS SHOP &f❄"), List.of()));
     }
 
     private ItemStack button(Material material, Component name, List<Component> lore) {
