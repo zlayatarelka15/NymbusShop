@@ -1,0 +1,19 @@
+name: NymbusShop
+version: '1.0.0'
+main: me.nymbus.shop.Main
+api-version: '1.21'
+depend: [Vault]
+description: GUI-магазин на 8 категорий с Vault-экономикой
+
+commands:
+  shop:
+    description: Открыть магазин
+    usage: /shop [категория|reload]
+
+permissions:
+  nymbusshop.use:
+    description: Доступ к магазину
+    default: true
+  nymbusshop.admin:
+    description: Перезагрузка конфига
+    default: op

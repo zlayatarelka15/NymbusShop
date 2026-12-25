@@ -1,0 +1,135 @@
+# NymbusShop. После правок: /shop reload
+currency-format: "%amount% $"
+
+sounds:
+  success: "minecraft:entity.experience_orb.pickup"
+  deny: "minecraft:entity.villager.no"
+
+messages:
+  prefix: "&8[&bNymbusShop&8] &r"
+  main-title: "&8Магазин Nymbus"
+  success: "&aКуплено &f%amount% x %item% &aза &f%price%"
+  no-money: "&cНедостаточно денег. Нужно: &f%price%"
+  no-space: "&cНедостаточно места в инвентаре."
+  no-permission: "&cНет прав."
+  no-economy: "&cЭкономика недоступна."
+  transaction-failed: "&cОшибка оплаты, покупка отменена."
+  players-only: "&cКоманда только для игроков."
+  unknown-category: "&cКатегории: &f%list%"
+  reloaded: "&aКонфиг перезагружен."
+  reload-failed: "&cОшибка в config.yml, смотрите консоль."
+
+# Цены за 1 штуку
+categories:
+  farm:
+    title: "Ферма и еда"
+    icon: WHEAT
+    items:
+      WHEAT: 3500.0
+      CARROT: 3200.0
+      POTATO: 3200.0
+      BEETROOT: 3800.0
+      SUGAR_CANE: 1300.0
+      PUMPKIN: 1800.0
+      MELON_SLICE: 350.0
+      CACTUS: 900.0
+      COCOA_BEANS: 2000.0
+      APPLE: 6500.0
+      BAMBOO: 450.0
+      KELP: 300.0
+
+  drops:
+    title: "Дроп с мобов"
+    icon: BLAZE_ROD
+    items:
+      ROTTEN_FLESH: 750.0
+      BONE: 1300.0
+      STRING: 1300.0
+      SPIDER_EYE: 1600.0
+      SLIME_BALL: 3500.0
+      LEATHER: 3800.0
+      ENDER_PEARL: 15000.0
+      BLAZE_ROD: 7500.0
+      GHAST_TEAR: 24000.0
+
+  ores:
+    title: "Руды и слитки"
+    icon: DIAMOND
+    items:
+      COAL: 1300.0
+      RAW_COPPER: 750.0
+      COPPER_INGOT: 950.0
+      RAW_IRON: 2200.0
+      IRON_INGOT: 2600.0
+      RAW_GOLD: 3200.0
+      GOLD_INGOT: 3800.0
+      LAPIS_LAZULI: 950.0
+      QUARTZ: 1200.0
+      EMERALD: 7500.0
+      DIAMOND: 24000.0
+
+  raid:
+    title: "Рейды и осада"
+    icon: TNT
+    items:
+      TNT: 18000.0
+      GUNPOWDER: 2600.0
+      SAND: 700.0
+      FLINT_AND_STEEL: 2200.0
+      END_CRYSTAL: 35000.0
+      RESPAWN_ANCHOR: 75000.0
+      GLOWSTONE: 3200.0
+
+  pvp:
+    title: "PvP-расходники"
+    icon: GOLDEN_APPLE
+    items:
+      GOLDEN_APPLE: 38000.0
+      EXPERIENCE_BOTTLE: 9000.0
+      SHIELD: 7500.0
+      ARROW: 450.0
+      SPECTRAL_ARROW: 1300.0
+      COBWEB: 9000.0
+      CHORUS_FRUIT: 7500.0
+      MILK_BUCKET: 5000.0
+
+  blocks:
+    title: "Стройка и базы"
+    icon: OBSIDIAN
+    items:
+      OBSIDIAN: 7500.0
+      CRYING_OBSIDIAN: 12000.0
+      COBBLESTONE: 120.0
+      COBBLED_DEEPSLATE: 150.0
+      STONE_BRICKS: 240.0
+      DEEPSLATE_BRICKS: 300.0
+      GLASS: 260.0
+      SOUL_SAND: 900.0
+
+  potions:
+    title: "Алхимия и зелья"
+    icon: BREWING_STAND
+    items:
+      NETHER_WART: 2600.0
+      GLASS_BOTTLE: 180.0
+      BREWING_STAND: 15000.0
+      BLAZE_POWDER: 3800.0
+      MAGMA_CREAM: 5200.0
+      FERMENTED_SPIDER_EYE: 3200.0
+      REDSTONE: 750.0
+      GLOWSTONE_DUST: 900.0
+      SUGAR: 1400.0
+
+  gear:
+    title: "Снаряжение и утилиты"
+    icon: ANVIL
+    items:
+      ENDER_CHEST: 85000.0
+      ANVIL: 42000.0
+      NAME_TAG: 24000.0
+      WATER_BUCKET: 4800.0
+      LAVA_BUCKET: 7200.0
+      LEAD: 3000.0
+      BOOK: 3500.0
+      COMPASS: 2600.0
+      SPYGLASS: 5200.0
